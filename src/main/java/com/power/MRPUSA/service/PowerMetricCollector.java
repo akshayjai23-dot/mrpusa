@@ -12,7 +12,7 @@ import java.util.List;
 import java.util.Map;
 import javax.annotation.PreDestroy;
 
-import autovalue.shaded.com.google.common.base.Strings;
+import org.apache.commons.lang3.StringUtils;
 import com.fasterxml.jackson.databind.JsonNode;
 import com.fasterxml.jackson.databind.ObjectMapper;
 import com.opencsv.CSVWriter;
@@ -199,11 +199,11 @@ public class PowerMetricCollector {
     private JSONObject getRedfishInfo(String hostname, String vendor, String consoleFqdn) {
         JSONObject out = new JSONObject();
 
-        if (Strings.isNullOrEmpty(vendor)) {
+        if (StringUtils.isEmpty(vendor)) {
             log.warn("{}: Unable to get a hardware vendor for the device", hostname);
             return out;
         }
-        if (Strings.isNullOrEmpty(consoleFqdn)) {
+        if (StringUtils.isEmpty(consoleFqdn)) {
             log.warn("{}: Device name/consoleFqdn could not be found for given hostname. The server should exist in Device collector",
                     hostname);
             return out;
@@ -243,7 +243,7 @@ public class PowerMetricCollector {
             failure.put("errorCode", errorCode);
             failure.put("message", error);
 
-            if (!Strings.isNullOrEmpty(metadata)) {
+            if (!StringUtils.isEmpty(metadata)) {
                 failure.put("metadata", metadata);
             }
         } catch (Exception ex) {
