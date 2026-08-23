@@ -5,7 +5,7 @@
 <parent>
 <groupId>org.springframework.boot</groupId>
 <artifactId>spring-boot-starter-parent</artifactId>
-<version>2.7.15</version>
+<version>3.3.5</version>
 <relativePath/> 
 </parent>
 <groupId>com.power.MRPUSA</groupId>
@@ -47,8 +47,8 @@
 </dependency>
 <dependency>
 <groupId>org.springdoc</groupId>
-<artifactId>springdoc-openapi-ui</artifactId>
-<version>1.6.15</version>
+<artifactId>springdoc-openapi-starter-webmvc-ui</artifactId>
+<version>2.6.0</version>
 <exclusions>
 <exclusion>
 <groupId>org.yaml</groupId>
@@ -63,8 +63,8 @@
 </dependency>
  
         <dependency>
-<groupId>org.apache.httpcomponents</groupId>
-<artifactId>httpclient</artifactId>
+<groupId>org.apache.httpcomponents.client5</groupId>
+<artifactId>httpclient5</artifactId>
 </dependency>
 <dependency>
 <groupId>org.json</groupId>
@@ -99,12 +99,10 @@
 <dependency>
 <groupId>com.fasterxml.jackson.dataformat</groupId>
 <artifactId>jackson-dataformat-csv</artifactId>
-<version>2.13.0</version>
 </dependency>
 <dependency>
 <groupId>com.fasterxml.jackson.core</groupId>
 <artifactId>jackson-core</artifactId>
-<version>2.13.1</version>
 </dependency>
 </dependencies>
 <build>

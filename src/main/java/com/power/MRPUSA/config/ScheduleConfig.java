@@ -1,6 +1,6 @@
 package com.power.MRPUSA.config;
 
-import javax.annotation.PostConstruct;
+import jakarta.annotation.PostConstruct;
 
 import com.power.MRPUSA.service.PhysicalServerCollector;
 import lombok.extern.slf4j.Slf4j;
