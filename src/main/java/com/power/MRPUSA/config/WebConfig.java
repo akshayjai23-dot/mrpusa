@@ -5,8 +5,8 @@ import java.security.KeyStoreException;
 import java.security.NoSuchAlgorithmException;
 import java.security.cert.X509Certificate;
 import java.util.concurrent.TimeUnit;
-import javax.net.ssl.HostnameVerifier;
-import javax.net.ssl.SSLContext;
+import jakarta.net.ssl.HostnameVerifier;
+import jakarta.net.ssl.SSLContext;
 
 import lombok.extern.slf4j.Slf4j;
 import org.apache.http.config.Registry;
