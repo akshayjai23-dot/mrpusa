@@ -1,26 +1,19 @@
 package com.power.MRPUSA.service;
 
-import static com.jayway.jsonpath.internal.path.PathCompiler.fail;
 import static org.junit.jupiter.api.Assertions.assertNotNull;
+import static org.junit.jupiter.api.Assertions.fail;
 
 import java.io.File;
 import java.io.IOException;
 
 import com.fasterxml.jackson.databind.JsonNode;
 import com.fasterxml.jackson.databind.ObjectMapper;
-import org.junit.Test;
-import org.junit.runner.RunWith;
-import org.powermock.core.classloader.annotations.PowerMockIgnore;
-import org.powermock.core.classloader.annotations.PrepareForTest;
-import org.powermock.modules.junit4.PowerMockRunner;
+import org.junit.jupiter.api.Test;
 
 /**
  * TestJsonToCsvData test class is designed to ensure JSON file should not be null while converting
  * input JSON to output CSV file
  */
-@RunWith(PowerMockRunner.class)
-@PrepareForTest(TestJsonToCsvData.class)
-@PowerMockIgnore({"com.sun.org.apache.xerces.*", "javax.xml.*", "org.xml.*", "javax.management.*"})
 public class TestJsonToCsvData {
 
     @Test
@@ -40,9 +33,3 @@ public class TestJsonToCsvData {
 
 
 }
-
-
-
-
-
-
