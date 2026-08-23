@@ -14,7 +14,7 @@ import java.util.stream.StreamSupport;
 import javax.annotation.PostConstruct;
 import javax.annotation.PreDestroy;
 
-import autovalue.shaded.com.google.common.base.Strings;
+import org.apache.commons.lang3.StringUtils;
 import lombok.SneakyThrows;
 import lombok.extern.slf4j.Slf4j;
 import org.json.JSONArray;
@@ -163,8 +163,8 @@ public class PhysicalServerCollector implements ICollector {
             if (!deviceResponse.equalsIgnoreCase("[]")) {
                 JSONObject device = new JSONArray(deviceResponse).getJSONObject(0).getJSONObject("device");
 
-                if (Strings.isNullOrEmpty(device.optString("consoleFqdn"))) {
-                    if (!Strings.isNullOrEmpty(device.optString("consoleIpAddress"))) {
+                if (StringUtils.isEmpty(device.optString("consoleFqdn"))) {
+                    if (!StringUtils.isEmpty(device.optString("consoleIpAddress"))) {
                         wrapped.put("consoleFqdn", device.optString("consoleIpAddress"));
                     }
                 } else {
