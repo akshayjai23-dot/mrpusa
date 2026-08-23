@@ -1,6 +1,6 @@
 package com.power.MRPUSA.controller;
 
-import javax.validation.Valid;
+import jakarta.validation.Valid;
 
 import com.power.MRPUSA.service.PhysicalServerCollector;
 import com.power.MRPUSA.service.ICollector;
